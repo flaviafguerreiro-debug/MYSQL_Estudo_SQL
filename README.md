@@ -22,4 +22,4 @@ Consolidar os fundamentos de bancos de dados relacionais e consultas SQL na prá
 
 ---
 
-*Repositório de estudos mantido por **Flávia Guerreiro**.
+*Repositório de estudos mantido por Flávia Guerreiro.
