@@ -11,7 +11,7 @@ Consolidar os fundamentos de bancos de dados relacionais e consultas SQL na prá
 * 📁 **[Aula_02](https://github.com/flaviafguerreiro-debug/MYSQL_Estudo_SQL/tree/main/Aula_02)** — Prática de consultas e manipulação de dados em SQL (`AulaMYSQL_2.sql`).
 * 📁 **[Aula_03](https://github.com/flaviafguerreiro-debug/MYSQL_Estudo_SQL/tree/main/Aula_03)** — Exercícios e comandos da terceira aula de MySQL (`Aula_MYSQL_3.sql`).
 
-## Ferramentas e Tecnologias
+## Ferramentas
 * **Banco de Dados:** MySQL
 * **Versionamento:** Git e GitHub
 
