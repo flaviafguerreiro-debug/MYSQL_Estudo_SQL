@@ -7,11 +7,12 @@ Consolidar os fundamentos de bancos de dados relacionais e consultas SQL na prá
 
 ## Estrutura do Repositório
 
-* 📁 **[Atividade](https://github.com/flaviafguerreiro-debug/MYSQL_Estudo_SQL/tree/main/Atividade)** — Scripts e exercícios práticos, incluindo a configuração do banco de dados `midia_social_db` (`Atividade_MYSQL.sql`).
-* 📁 **[Aula_02](https://github.com/flaviafguerreiro-debug/MYSQL_Estudo_SQL/tree/main/Aula_02)** — Prática de consultas e manipulação de dados em SQL (`AulaMYSQL_2.sql`).
-* 📁 **[Aula_03](https://github.com/flaviafguerreiro-debug/MYSQL_Estudo_SQL/tree/main/Aula_03)** — Exercícios e comandos da terceira aula de MySQL (`Aula_MYSQL_3.sql`).
+* 📁 **[Atividade](./Atividade)** — Scripts e exercícios práticos, incluindo a configuração do banco de dados `midia_social_db` (`Atividade_MYSQL.sql`).
+* 📁 **[Atividade_2](./Atividade_2)** — Exercícios e consultas da segunda atividade de SQL.
+* 📁 **[Aula_02](./Aula_02)** — Prática de consultas e manipulação de dados em SQL (`AulaMYSQL_2.sql`).
+* 📁 **[Aula_03](./Aula_03)** — Exercícios e comandos da terceira aula de MySQL (`Aula_MYSQL_3.sql`).
 
-## Ferramentas
+## Ferramentas e Tecnologias
 * **Banco de Dados:** MySQL
 * **Versionamento:** Git e GitHub
 
@@ -22,4 +23,4 @@ Consolidar os fundamentos de bancos de dados relacionais e consultas SQL na prá
 
 ---
 
-*Repositório de estudos mantido por Flávia Guerreiro.
+*Repositório de estudos mantido por Flávia Guerreiro.*
