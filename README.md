@@ -9,11 +9,11 @@ Consolidar os fundamentos de bancos de dados relacionais e consultas SQL na prá
 
 * 📁 **[Atividade](./Atividade)** — Scripts e exercícios práticos, incluindo a configuração do banco de dados `midia_social_db` (`Atividade_MYSQL.sql`).
 * 📁 **[Atividade_2](./Atividade_2)** — Exercícios e consultas da segunda atividade de SQL.
-* * 📁 **[Atividade_3](./Atividade_3)** — Script SQL de consultas ao banco de dados `vendas_lab2_db`.
+* 📁 **[Atividade_3](./Atividade_3)** — Script SQL de consultas ao banco de dados `vendas_lab2_db`.
 * 📁 **[Aula_02](./Aula_02)** — Prática de consultas e manipulação de dados em SQL (`AulaMYSQL_2.sql`).
 * 📁 **[Aula_03](./Aula_03)** — Exercícios e comandos da terceira aula de MySQL (`Aula_MYSQL_3.sql`).
-  
-# Ferramentas e Tecnologias
+* 📁 **[Aula_04_Limpeza_de_Dados](./Aula_04_Limpeza_de_Dados)** — Scripts e práticas da aula de limpeza e tratamento de dados.  
+## Ferramentas e Tecnologias
 * **Banco de Dados:** MySQL
 * **Versionamento:** Git e GitHub
 
