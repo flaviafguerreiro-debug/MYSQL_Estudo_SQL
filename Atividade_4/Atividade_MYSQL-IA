@@ -1,0 +1,104 @@
+Use db_vendas;
+
+CREATE TABLE RegionalSales (
+    Region VARCHAR(50),
+    Product VARCHAR(50),
+    Sales INT,
+    SaleDate DATE
+);
+
+INSERT INTO RegionalSales (Region, Product, Sales, SaleDate)
+VALUES
+('North', 'Widget A', 120, '2023-01-10'),
+('South', 'Widget B', 200, '2023-01-15'),
+('East', 'Widget A', 300, '2023-02-01'),
+('West', 'Widget C', 150, '2023-02-20'),
+('North', 'Widget B', 250, '2023-02-25'),
+('South', 'Widget A', 180, '2023-03-05'),
+('East', 'Widget C', 310, '2023-03-10'),
+('West', 'Widget A', 220, '2023-03-15');
+
+-- Qual região teve as maiores vendas em março de 2023?
+SELECT Region, SUM(Sales) AS TotalSales
+FROM RegionalSales
+WHERE SaleDate BETWEEN '2023-03-01' AND '2023-03-31'
+GROUP BY Region
+ORDER BY TotalSales DESC
+LIMIT 1;
+
+-- Adicione uma condição para excluir regiões com vendas totais inferiores a 200.
+SELECT Region, SUM(Sales) AS TotalSales
+FROM RegionalSales
+WHERE SaleDate BETWEEN '2023-03-01' AND '2023-03-31'
+GROUP BY Region
+HAVING SUM(Sales) >= 200
+ORDER BY TotalSales DESC
+LIMIT 1;
+
+-- Classifique os resultados por total de vendas em ordem decrescente.
+SELECT 
+    Region, SUM(Sales) AS TotalSales
+FROM
+    RegionalSales
+GROUP BY Region
+ORDER BY TotalSales DESC;
+
+
+-- consolidar as três informações em uma única consulta utilizando agregação, filtros condicionais e uma classificação final.
+SELECT
+    Region,
+    SUM(Sales) AS TotalSales,
+    SUM(
+        CASE
+            WHEN SaleDate BETWEEN '2023-03-01' AND '2023-03-31'
+            THEN Sales
+            ELSE 0
+        END
+    ) AS MarchSales
+FROM RegionalSales
+GROUP BY Region
+HAVING SUM(
+    CASE
+        WHEN SaleDate BETWEEN '2023-03-01' AND '2023-03-31'
+        THEN Sales
+        ELSE 0
+    END
+) >= 200
+ORDER BY TotalSales DESC;
+
+
+-- Destacando apenas a região líder em março (mantendo todas as informações na mesma consulta), 
+SELECT
+    Region,
+    SUM(Sales) AS TotalSales,
+    SUM(
+        CASE
+            WHEN SaleDate BETWEEN '2023-03-01' AND '2023-03-31'
+            THEN Sales
+            ELSE 0
+        END
+    ) AS MarchSales
+FROM RegionalSales
+GROUP BY Region
+HAVING SUM(
+    CASE
+        WHEN SaleDate BETWEEN '2023-03-01' AND '2023-03-31'
+        THEN Sales
+        ELSE 0
+    END
+) >= 200
+ORDER BY MarchSales DESC
+LIMIT 1;
+
+
+-- Para analisar a tendência de vendas do Widget A na região East ao longo do tempo, você pode agrupar as vendas por mês.
+SELECT
+    DATE_FORMAT(SaleDate, '%Y-%m') AS Mes,
+    SUM(Sales) AS TotalSales
+FROM RegionalSales
+WHERE Region = 'East'
+  AND Product = 'Widget A'
+GROUP BY DATE_FORMAT(SaleDate, '%Y-%m')
+ORDER BY Mes; 
+
+
