@@ -91,7 +91,13 @@ ORDER BY MarchSales DESC
 LIMIT 1;
 
 
--- Para analisar a tendência de vendas do Widget A na região East ao longo do tempo, você pode agrupar as vendas por mês.
+-- Insight inicial:
+-- O Widget A apresenta um bom desempenho na região East.
+
+-- Pergunta de acompanhamento:
+-- Qual é a tendência de vendas do Widget A no Leste 
+
+
 SELECT
     DATE_FORMAT(SaleDate, '%Y-%m') AS Mes,
     SUM(Sales) AS TotalSales
@@ -99,6 +105,10 @@ FROM RegionalSales
 WHERE Region = 'East'
   AND Product = 'Widget A'
 GROUP BY DATE_FORMAT(SaleDate, '%Y-%m')
-ORDER BY Mes; 
+ORDER BY Mes;
 
-
+-- Análise:
+-- O Widget A registrou 300 vendas na região East em fevereiro de 2023.
+-- Como há apenas um mês de dados para esse produto na região,
+-- não é possível identificar uma tendência de crescimento ou queda.
+-- Seriam necessários dados de meses adicionais para uma análise temporal mais completa.
